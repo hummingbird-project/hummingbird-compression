@@ -6,8 +6,8 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-import CompressNIO
-import Hummingbird
+public import CompressNIO
+public import Hummingbird
 import Logging
 
 /// Middleware for decompressing request bodies
