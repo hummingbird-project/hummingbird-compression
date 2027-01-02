@@ -6,9 +6,9 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-import CompressNIO
-import Hummingbird
-import Logging
+public import CompressNIO
+public import Hummingbird
+public import Logging
 
 // ResponseBodyWriter that writes a compressed version of the response to a parent writer
 final class CompressedBodyWriter<ParentWriter: ResponseBodyWriter>: ResponseBodyWriter {
